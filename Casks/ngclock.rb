@@ -1,6 +1,6 @@
 cask "ngclock" do
-  version "0.7.0"
-  sha256 "a96b76977e9cb3157eb6443956c277af2b07736b0c5552628c77a6cc7d49a45e"
+  version "0.8.0"
+  sha256 "ecd188286d581f115cf7decf5af6e21fc641be90c35b6f7dcbfd3c2c9db8b250"
 
   url "https://github.com/AMZNGM/ngclock-releases/releases/download/v#{version}/NGCLock-mac-arm64.dmg"
   name "NGCLock"
@@ -13,7 +13,7 @@ cask "ngclock" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "NGCLock.app"
 
@@ -23,6 +23,7 @@ cask "ngclock" do
     "~/Library/Caches/com.ngm.ngclock",
     "~/Library/HTTPStorages/com.ngm.ngclock",
     "~/Library/Preferences/com.ngm.ngclock.plist",
+    "~/Library/WebKit/com.ngm.ngclock",
     "~/Library/Saved Application State/com.ngm.ngclock.savedState",
   ]
 
