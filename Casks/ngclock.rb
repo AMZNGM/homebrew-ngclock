@@ -1,6 +1,6 @@
 cask "ngclock" do
-  version "0.8.1"
-  sha256 "1eeb29bc63745a6ed65dc113c33677b4427955b1a2697c3b4e416c0a7ae71ed3"
+  version "0.8.2"
+  sha256 "d5a8bc51b5a8a090aec72d408fd1857a1261bbcf5f328827e137b9556f65140e"
 
   url "https://github.com/AMZNGM/ngclock-releases/releases/download/v#{version}/NGCLock-mac-arm64.dmg"
   name "NGCLock"
